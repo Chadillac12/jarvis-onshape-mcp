@@ -70,6 +70,7 @@ markers = [
     "asyncio: marks tests as async",
     "unit: marks tests as unit tests",
     "integration: marks tests as integration tests",
+    "onshape_live: opt-in live Onshape tests requiring explicit credentials",
     "slow: marks tests as slow running",
 ]
 
